@@ -27,7 +27,7 @@
     "check:public": "node scripts/check-public-safe.mjs"
   },
   "dependencies": {
-    "hono": "^4.13.20",
+    "hono": "^4.13.26",
     "lucide-react": "^1.78.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
